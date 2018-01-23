@@ -13,9 +13,9 @@ There are lots of possibilities here and I am really flexible. I would prefer to
 Common Sense Media and API: https://www.commonsensemedia.org/book-reviews#,  https://www.commonsensemedia.org/developers/api
 
 ## Related Apps
-Good Reads: https://www.goodreads.com/
-Litsy: https://litsy.com/
-Rex: https://www.rex.is/home
+* Good Reads: https://www.goodreads.com/
+* Litsy: https://litsy.com/
+* Rex: https://www.rex.is/home
 
 ## Development Team
 Name | GitHub | Email
