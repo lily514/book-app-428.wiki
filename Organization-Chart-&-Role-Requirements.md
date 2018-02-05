@@ -30,7 +30,7 @@ Back End Persons (Alex & Rachael)
 * Expected to either partner program or divide labor between themselves.
 
 Recommendation Algorithm (Emily):
-* Responsible to research ways to recommend books to users
+* Responsible to research ways to recommend books to users (i.e. data analysis, social-based, machine learning, etc.)
 * Also responsible for additional features, time permitting, such as group chat
 * Works closely with External API Manager
 
