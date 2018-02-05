@@ -23,7 +23,7 @@ Name | GitHub | Email
 Lily Carlson | lily514 |l.hamelaswood@gmail.com
 Emily Menden | emenden | ee.menden@gmail.com
 Michael Gardanier | mgardanier | mgardanier@gmail.com
-Taetem Simms | taetem |
+Taetem Simms | taetem | taetem.simms@gmail.com 
 Alex Boswell | alexanderboswell | alexanderboswell@gmail.com
 Becca Redd | bexredd | r.redd94@gmail.com
 Trevor Howell | Master-Owl | tkhowell95@gmail.com
