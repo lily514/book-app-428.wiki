@@ -1,4 +1,8 @@
-Welcome to the book-app-428 wiki!
+## Deliverables
+
+1. Organization Chart w/Roles
+2. Requirements Document
+
 
 ![Book Shelf](http://www-tc.pbs.org/wgbh/americanexperience/media/filer_public_thumbnails/filer_public/f8/a1/f8a10d40-596f-4ad1-8db5-fa6edf834e55/idealbookshelfcp524-wgbhamericanexperience-bannedbooks-2000web.jpg__2000x1161_q85_crop_subsampling-2_upscale.jpg)
 
