@@ -1,6 +1,6 @@
 ## Deliverables
 
-1. [[Organization Chart]]
+1. [[Organization Chart and Role Requirements]]
 2. [[Requirements Document]]
 
 
