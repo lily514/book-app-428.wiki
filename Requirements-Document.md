@@ -1,5 +1,3 @@
-#Requirements doc to go here
-
 CORE REQUIREMENTS (From a User Perspective):
 * View a book profile
      * Way to search for a book
