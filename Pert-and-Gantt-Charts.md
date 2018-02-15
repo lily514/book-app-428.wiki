@@ -15,7 +15,8 @@
 * Add book reviews
 * 
 * 
-* 
+* Architecture Initial Completion
+* API Interfaces Complete
 
 ## Pert
 
