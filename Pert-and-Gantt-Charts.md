@@ -16,7 +16,7 @@
 * 
 * 
 * Architecture Initial Completion
-* API Interfaces Complete
+* Local API Interfaces Complete
 
 ## Pert
 
