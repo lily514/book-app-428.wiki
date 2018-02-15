@@ -16,7 +16,11 @@
 * 
 * 
 * Architecture Initial Completion
-* Local API Interfaces Complete
+     * Backend
+     * Client
+     * Network/Communication
+* Local API Interfaces Complete (designed/stubbed)
+* Optimization/Performance ?
 
 ## Pert
 
