@@ -9,7 +9,7 @@
 3. Friend Interaction
 4. Additional Interaction
 
-## Critical Path
+## Critical Path (21 hours)
 * 1.1 User Login
 * 1.4 Profile Characteristics for Recommendations
 * 3.2 Follow users
